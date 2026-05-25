@@ -1,0 +1,102 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+.navbar {
+    height: 10vh;
+    width: 100%;
+    background-color: rgb(59, 59, 59);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar h1 {
+    font-size: 60px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.layout {
+    height: 90vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.win {
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.win p {
+    font-size: 40px;
+    color: rgb(7, 145, 7);
+}
+
+.hide {
+     display: none;
+}
+
+.win .newbtn {
+    height: 40px;
+    width: 100px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+}
+
+.win button {
+     font-size: 15px;
+    font-weight: 700;
+    color: rgb(162, 16, 16);
+}
+
+.cont {
+    height: 70%;
+    width: 30%;
+    background-color: cadetblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-radius: 10px;
+
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+   box-shadow: 2px 2px 2px 2px rgb(15, 15, 15) inset;
+   font-size:45px;
+   font-weight: 500;
+   color: brown;
+   background-color: wheat;
+
+}
+
+#reset {
+    padding: 10px 10px 10px 10px;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 500;
+    background-color: rgb(235, 64, 64);
+    border: solid 2px whitesmoke;
+}
